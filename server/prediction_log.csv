@@ -1,0 +1,414 @@
+dur,proto,service,state,spkts,dpkts,sbytes,dbytes,rate,ct_dst_sport_ltm,ct_dst_src_ltm,is_ftp_login,ct_ftp_cmd,ct_flw_http_mthd,ct_src_ltm,ct_srv_dst,is_sm_ips_ports,employee_id,employee_name,PredictedRiskScore,Anomaly,Explanation,Confidence,Timestamp,Alert_Name,Alert_ID
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T03:57:55.122061,Unauthorized File Access,al01
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T03:57:58.174382,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T03:58:01.232905,Database Connection Anomaly,al03
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-07T03:58:04.288658,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-07T03:58:07.351871,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-07T03:58:10.416412,Unauthorized File Access,al01
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-07T03:58:13.477515,Privilege Escalation Attempt,al01
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T04:48:18.104631,Privilege Escalation Attempt,al02
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T04:48:21.153243,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T04:48:24.198719,Database Connection Anomaly,al04
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-07T04:48:27.259170,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-07T04:48:30.318271,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-07T04:48:33.374071,Suspicious Login Activity,al01
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-07T04:48:36.415558,Unauthorized File Access,al02
+22.34,tcp,http,FIN,11,48,1445,1767,8.37,10,5,0,0,1,2,10,0,emp025,Yara,39.33,Yes,Moderate risk behavior detected,76.28%,2025-08-07T04:48:39.479252,,
+28.5,udp,http,ESTABLISHED,17,38,780,1715,33.62,7,4,0,0,0,6,9,0,emp009,Ivy,42.08,Yes,High risk behavior detected,82.39%,2025-08-07T04:48:42.536431,Database Connection Anomaly,al02
+23.76,udp,http,FIN,17,29,752,1112,41.75,3,1,0,0,2,9,6,0,emp019,Sam,38.03,No,Normal activity,73.39%,2025-08-07T04:48:45.591781,,
+8.12,udp,http,FIN,10,17,1885,1627,23.6,10,4,0,0,1,5,1,0,emp014,Nate,43.54,Yes,High risk behavior detected,85.64%,2025-08-07T04:48:48.648390,Database Connection Anomaly,al03
+24.94,udp,http,FIN,43,22,1022,591,43.77,5,1,0,0,2,7,1,0,emp017,Quinn,41.72,Yes,High risk behavior detected,81.61%,2025-08-07T04:48:51.697436,Database Connection Anomaly,al04
+1.34,icmp,ftp,INT,87,90,8011,6258,229.17,12,13,1,5,9,22,28,1,emp016,Paul,29.51,No,Normal activity,54.46%,2025-08-07T04:48:54.758905,,
+27.75,tcp,http,ESTABLISHED,28,44,1722,1400,20.71,3,4,0,0,2,1,6,0,emp003,Charlie,37.28,No,Normal activity,71.74%,2025-08-07T04:48:57.811043,,
+12.64,udp,http,ESTABLISHED,10,37,880,891,49.94,10,4,0,0,2,10,9,0,emp011,Kate,41.33,Yes,High risk behavior detected,80.73%,2025-08-07T04:49:00.873098,Unauthorized File Access,al01
+11.94,udp,http,FIN,14,47,1581,1117,33.83,7,5,0,0,2,1,8,0,emp007,Grace,38.26,No,Normal activity,73.91%,2025-08-07T04:49:03.934006,,
+24.18,tcp,dns,FIN,22,12,1748,1322,46.36,3,4,0,0,1,6,2,0,emp016,Paul,40.9,Yes,Moderate risk behavior detected,79.78%,2025-08-07T04:49:06.997443,,
+0.34,icmp,ssh,INT,91,93,8530,9557,200.28,17,15,1,8,6,23,24,1,emp015,Olive,28.8,No,Normal activity,52.9%,2025-08-07T04:49:10.063554,,
+6.44,tcp,dns,ESTABLISHED,24,46,907,1959,15.2,3,5,0,0,2,9,8,0,emp025,Yara,40.95,Yes,Moderate risk behavior detected,79.89%,2025-08-07T04:49:13.132044,,
+4.27,icmp,ftp,INT,83,96,6832,9256,506.81,20,18,1,8,9,25,25,1,emp022,Victor,29.5,No,Normal activity,54.44%,2025-08-07T04:49:16.192302,,
+3.5,icmp,ssh,CON,97,91,5387,5349,760.02,12,10,1,9,5,26,28,1,emp008,Hank,29.23,No,Normal activity,53.85%,2025-08-07T04:49:19.244526,,
+17.01,tcp,http,ESTABLISHED,15,26,775,1303,38.91,9,2,0,0,0,3,10,0,emp007,Grace,39.34,Yes,Moderate risk behavior detected,76.3%,2025-08-07T04:49:22.303010,,
+23.32,tcp,dns,ESTABLISHED,10,21,1523,699,42.21,2,5,0,0,0,9,8,0,emp007,Grace,37.0,No,Normal activity,71.12%,2025-08-07T04:49:25.352849,,
+29.27,udp,dns,ESTABLISHED,19,14,1537,977,42.57,6,1,0,0,0,6,1,0,emp004,David,46.96,Yes,High risk behavior detected,93.24%,2025-08-07T04:49:28.409579,Unauthorized File Access,al01
+15.66,tcp,http,FIN,34,10,1897,1201,39.7,6,2,0,0,2,6,10,0,emp020,Tina,39.12,Yes,Moderate risk behavior detected,75.83%,2025-08-07T04:49:31.466922,,
+2.95,icmp,ftp,CON,83,94,8940,9162,436.1,14,19,1,10,5,23,24,1,emp012,Leo,30.77,No,Normal activity,57.27%,2025-08-07T04:49:34.514531,,
+18.05,tcp,dns,FIN,16,23,1064,908,22.58,1,1,0,0,1,2,2,0,emp017,Quinn,44.3,Yes,High risk behavior detected,87.33%,2025-08-07T04:49:37.566881,Suspicious Login Activity,al04
+28.55,udp,dns,FIN,40,40,1647,1893,22.6,6,5,0,0,2,2,6,0,emp025,Yara,42.03,Yes,High risk behavior detected,82.28%,2025-08-07T04:49:40.621457,Suspicious Login Activity,al02
+27.32,udp,dns,ESTABLISHED,48,39,1478,1761,24.59,4,4,0,0,1,10,4,0,emp005,Eve,44.0,Yes,High risk behavior detected,86.66%,2025-08-07T04:49:43.681283,Suspicious Login Activity,al03
+26.38,udp,dns,FIN,39,28,1536,1792,36.73,8,1,0,0,2,10,9,0,emp022,Victor,42.38,Yes,High risk behavior detected,83.07%,2025-08-07T04:49:46.736718,Privilege Escalation Attempt,al02
+14.36,tcp,http,FIN,43,41,538,615,19.67,3,4,0,0,1,6,6,0,emp009,Ivy,35.14,No,Normal activity,66.98%,2025-08-07T04:49:49.789376,,
+2.41,icmp,ssh,CON,90,95,5290,9383,480.01,17,17,1,9,5,25,28,1,emp019,Sam,29.9,No,Normal activity,55.33%,2025-08-07T04:49:52.842099,,
+2.07,icmp,ftp,INT,91,96,8478,8672,236.77,12,20,1,7,8,22,23,1,emp007,Grace,29.13,No,Normal activity,53.63%,2025-08-07T04:49:55.895707,,
+8.34,tcp,http,ESTABLISHED,10,22,1090,634,40.34,4,2,0,0,2,4,3,0,emp003,Charlie,41.58,Yes,High risk behavior detected,81.28%,2025-08-07T04:49:58.964885,Unauthorized File Access,al02
+1.29,icmp,ssh,INT,83,94,7426,7736,833.73,11,18,1,8,6,25,22,1,emp019,Sam,28.36,No,Normal activity,51.92%,2025-08-07T04:50:02.011209,,
+9.15,tcp,http,ESTABLISHED,33,25,846,1715,20.21,1,5,0,0,2,6,10,0,emp006,Frank,39.12,Yes,Moderate risk behavior detected,75.82%,2025-08-07T04:50:05.070748,,
+19.45,tcp,dns,FIN,46,16,1578,1695,20.29,5,1,0,0,2,10,9,0,emp003,Charlie,38.25,No,Normal activity,73.89%,2025-08-07T04:50:08.112996,,
+20.73,tcp,dns,ESTABLISHED,11,24,567,1418,14.2,4,2,0,0,1,2,2,0,emp017,Quinn,43.65,Yes,High risk behavior detected,85.89%,2025-08-07T04:50:11.167075,Suspicious Login Activity,al02
+14.9,udp,dns,ESTABLISHED,46,28,1209,878,17.97,1,3,0,0,1,4,1,0,emp015,Olive,45.81,Yes,High risk behavior detected,90.69%,2025-08-07T04:50:14.223052,Database Connection Anomaly,al01
+9.33,tcp,http,FIN,43,16,1005,1321,27.12,4,5,0,0,2,4,5,0,emp006,Frank,38.24,No,Normal activity,73.87%,2025-08-07T04:50:17.283243,,
+17.65,udp,dns,FIN,33,46,1171,1050,16.28,3,3,0,0,0,6,10,0,emp004,David,42.32,Yes,High risk behavior detected,82.93%,2025-08-07T04:50:20.338044,Unauthorized File Access,al03
+16.11,udp,dns,FIN,23,28,855,1476,43.8,9,2,0,0,2,7,6,0,emp014,Nate,43.0,Yes,High risk behavior detected,84.44%,2025-08-07T04:50:23.394865,Privilege Escalation Attempt,al02
+9.19,udp,http,FIN,49,47,1586,1355,44.69,3,5,0,0,0,9,1,0,emp009,Ivy,40.76,Yes,Moderate risk behavior detected,79.46%,2025-08-07T04:50:26.438818,,
+24.59,tcp,http,FIN,44,35,1630,1028,21.61,8,5,0,0,2,1,7,0,emp019,Sam,36.3,No,Normal activity,69.55%,2025-08-07T04:50:29.496576,,
+8.6,tcp,dns,FIN,45,23,1526,510,42.48,2,4,0,0,0,2,3,0,emp006,Frank,37.84,No,Normal activity,72.99%,2025-08-07T04:50:32.557573,,
+12.77,tcp,http,FIN,47,18,776,822,42.07,9,5,0,0,0,4,9,0,emp023,Wendy,35.15,No,Normal activity,66.99%,2025-08-07T04:50:35.610199,,
+29.68,tcp,dns,FIN,32,29,1519,1067,21.14,9,1,0,0,1,6,3,0,emp021,Uma,39.61,Yes,Moderate risk behavior detected,76.91%,2025-08-07T04:50:38.673821,,
+29.76,tcp,http,FIN,21,13,1831,1552,14.64,1,5,0,0,0,8,3,0,emp014,Nate,32.28,No,Normal activity,60.63%,2025-08-07T04:50:41.738927,,
+26.21,tcp,http,ESTABLISHED,45,29,1428,1437,27.72,2,3,0,0,1,5,10,0,emp020,Tina,37.0,No,Normal activity,71.12%,2025-08-07T04:50:44.796726,,
+11.66,udp,dns,ESTABLISHED,28,17,503,562,41.35,8,3,0,0,0,7,9,0,emp021,Uma,43.21,Yes,High risk behavior detected,84.91%,2025-08-07T04:50:47.860913,Privilege Escalation Attempt,al01
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T06:03:07.382862,Database Connection Anomaly,al01
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T06:03:10.443150,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T06:03:13.507787,Suspicious Login Activity,al01
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T06:05:07.003956,Unauthorized File Access,al04
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T06:05:10.056380,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T06:05:13.106685,Database Connection Anomaly,al02
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T08:50:18.938431,Suspicious Login Activity,al04
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T08:50:21.985905,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T08:50:25.032811,Unauthorized File Access,al01
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-07T08:50:28.091643,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-07T08:50:31.156479,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-07T08:50:34.214165,Suspicious Login Activity,al01
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-07T08:50:37.313541,Database Connection Anomaly,al01
+22.34,tcp,http,FIN,11,48,1445,1767,8.37,10,5,0,0,1,2,10,0,emp025,Yara,39.33,Yes,Moderate risk behavior detected,76.28%,2025-08-07T08:50:40.373641,,
+28.5,udp,http,ESTABLISHED,17,38,780,1715,33.62,7,4,0,0,0,6,9,0,emp009,Ivy,42.08,Yes,High risk behavior detected,82.39%,2025-08-07T08:50:43.424811,Unauthorized File Access,al01
+23.76,udp,http,FIN,17,29,752,1112,41.75,3,1,0,0,2,9,6,0,emp019,Sam,38.03,No,Normal activity,73.39%,2025-08-07T08:50:46.489915,,
+8.12,udp,http,FIN,10,17,1885,1627,23.6,10,4,0,0,1,5,1,0,emp014,Nate,43.54,Yes,High risk behavior detected,85.64%,2025-08-07T08:50:49.544545,Suspicious Login Activity,al04
+24.94,udp,http,FIN,43,22,1022,591,43.77,5,1,0,0,2,7,1,0,emp017,Quinn,41.72,Yes,High risk behavior detected,81.61%,2025-08-07T08:50:52.608866,Database Connection Anomaly,al01
+1.34,icmp,ftp,INT,87,90,8011,6258,229.17,12,13,1,5,9,22,28,1,emp016,Paul,29.51,No,Normal activity,54.46%,2025-08-07T08:50:55.671749,,
+27.75,tcp,http,ESTABLISHED,28,44,1722,1400,20.71,3,4,0,0,2,1,6,0,emp003,Charlie,37.28,No,Normal activity,71.74%,2025-08-07T08:50:58.731334,,
+12.64,udp,http,ESTABLISHED,10,37,880,891,49.94,10,4,0,0,2,10,9,0,emp011,Kate,41.33,Yes,High risk behavior detected,80.73%,2025-08-07T08:51:01.794067,Database Connection Anomaly,al04
+11.94,udp,http,FIN,14,47,1581,1117,33.83,7,5,0,0,2,1,8,0,emp007,Grace,38.26,No,Normal activity,73.91%,2025-08-07T08:51:04.852089,,
+24.18,tcp,dns,FIN,22,12,1748,1322,46.36,3,4,0,0,1,6,2,0,emp016,Paul,40.9,Yes,Moderate risk behavior detected,79.78%,2025-08-07T08:51:07.909331,,
+0.34,icmp,ssh,INT,91,93,8530,9557,200.28,17,15,1,8,6,23,24,1,emp015,Olive,28.8,No,Normal activity,52.9%,2025-08-07T08:51:10.968810,,
+6.44,tcp,dns,ESTABLISHED,24,46,907,1959,15.2,3,5,0,0,2,9,8,0,emp025,Yara,40.95,Yes,Moderate risk behavior detected,79.89%,2025-08-07T08:51:14.029418,,
+4.27,icmp,ftp,INT,83,96,6832,9256,506.81,20,18,1,8,9,25,25,1,emp022,Victor,29.5,No,Normal activity,54.44%,2025-08-07T08:51:17.080974,,
+3.5,icmp,ssh,CON,97,91,5387,5349,760.02,12,10,1,9,5,26,28,1,emp008,Hank,29.23,No,Normal activity,53.85%,2025-08-07T08:51:20.134373,,
+17.01,tcp,http,ESTABLISHED,15,26,775,1303,38.91,9,2,0,0,0,3,10,0,emp007,Grace,39.34,Yes,Moderate risk behavior detected,76.3%,2025-08-07T08:51:23.187619,,
+23.32,tcp,dns,ESTABLISHED,10,21,1523,699,42.21,2,5,0,0,0,9,8,0,emp007,Grace,37.0,No,Normal activity,71.12%,2025-08-07T08:51:26.248794,,
+29.27,udp,dns,ESTABLISHED,19,14,1537,977,42.57,6,1,0,0,0,6,1,0,emp004,David,46.96,Yes,High risk behavior detected,93.24%,2025-08-07T08:51:29.307716,Suspicious Login Activity,al04
+15.66,tcp,http,FIN,34,10,1897,1201,39.7,6,2,0,0,2,6,10,0,emp020,Tina,39.12,Yes,Moderate risk behavior detected,75.83%,2025-08-07T08:51:32.382854,,
+2.95,icmp,ftp,CON,83,94,8940,9162,436.1,14,19,1,10,5,23,24,1,emp012,Leo,30.77,No,Normal activity,57.27%,2025-08-07T08:51:35.444985,,
+18.05,tcp,dns,FIN,16,23,1064,908,22.58,1,1,0,0,1,2,2,0,emp017,Quinn,44.3,Yes,High risk behavior detected,87.33%,2025-08-07T08:51:38.508078,Suspicious Login Activity,al02
+28.55,udp,dns,FIN,40,40,1647,1893,22.6,6,5,0,0,2,2,6,0,emp025,Yara,42.03,Yes,High risk behavior detected,82.28%,2025-08-07T08:51:41.566928,Suspicious Login Activity,al02
+27.32,udp,dns,ESTABLISHED,48,39,1478,1761,24.59,4,4,0,0,1,10,4,0,emp005,Eve,44.0,Yes,High risk behavior detected,86.66%,2025-08-07T08:51:44.633617,Database Connection Anomaly,al03
+26.38,udp,dns,FIN,39,28,1536,1792,36.73,8,1,0,0,2,10,9,0,emp022,Victor,42.38,Yes,High risk behavior detected,83.07%,2025-08-07T08:51:47.694466,Suspicious Login Activity,al02
+14.36,tcp,http,FIN,43,41,538,615,19.67,3,4,0,0,1,6,6,0,emp009,Ivy,35.14,No,Normal activity,66.98%,2025-08-07T08:51:50.743926,,
+2.41,icmp,ssh,CON,90,95,5290,9383,480.01,17,17,1,9,5,25,28,1,emp019,Sam,29.9,No,Normal activity,55.33%,2025-08-07T08:51:53.805861,,
+2.07,icmp,ftp,INT,91,96,8478,8672,236.77,12,20,1,7,8,22,23,1,emp007,Grace,29.13,No,Normal activity,53.63%,2025-08-07T08:51:56.857685,,
+8.34,tcp,http,ESTABLISHED,10,22,1090,634,40.34,4,2,0,0,2,4,3,0,emp003,Charlie,41.58,Yes,High risk behavior detected,81.28%,2025-08-07T08:51:59.907522,Database Connection Anomaly,al02
+1.29,icmp,ssh,INT,83,94,7426,7736,833.73,11,18,1,8,6,25,22,1,emp019,Sam,28.36,No,Normal activity,51.92%,2025-08-07T08:52:02.971046,,
+9.15,tcp,http,ESTABLISHED,33,25,846,1715,20.21,1,5,0,0,2,6,10,0,emp006,Frank,39.12,Yes,Moderate risk behavior detected,75.82%,2025-08-07T08:52:06.024195,,
+19.45,tcp,dns,FIN,46,16,1578,1695,20.29,5,1,0,0,2,10,9,0,emp003,Charlie,38.25,No,Normal activity,73.89%,2025-08-07T08:52:09.077437,,
+20.73,tcp,dns,ESTABLISHED,11,24,567,1418,14.2,4,2,0,0,1,2,2,0,emp017,Quinn,43.65,Yes,High risk behavior detected,85.89%,2025-08-07T08:52:12.147745,Suspicious Login Activity,al02
+14.9,udp,dns,ESTABLISHED,46,28,1209,878,17.97,1,3,0,0,1,4,1,0,emp015,Olive,45.81,Yes,High risk behavior detected,90.69%,2025-08-07T08:52:15.207034,Privilege Escalation Attempt,al02
+9.33,tcp,http,FIN,43,16,1005,1321,27.12,4,5,0,0,2,4,5,0,emp006,Frank,38.24,No,Normal activity,73.87%,2025-08-07T08:52:18.264284,,
+17.65,udp,dns,FIN,33,46,1171,1050,16.28,3,3,0,0,0,6,10,0,emp004,David,42.32,Yes,High risk behavior detected,82.93%,2025-08-07T08:52:21.331545,Suspicious Login Activity,al01
+16.11,udp,dns,FIN,23,28,855,1476,43.8,9,2,0,0,2,7,6,0,emp014,Nate,43.0,Yes,High risk behavior detected,84.44%,2025-08-07T08:52:24.389947,Database Connection Anomaly,al03
+9.19,udp,http,FIN,49,47,1586,1355,44.69,3,5,0,0,0,9,1,0,emp009,Ivy,40.76,Yes,Moderate risk behavior detected,79.46%,2025-08-07T08:52:27.461825,,
+24.59,tcp,http,FIN,44,35,1630,1028,21.61,8,5,0,0,2,1,7,0,emp019,Sam,36.3,No,Normal activity,69.55%,2025-08-07T08:52:30.538148,,
+8.6,tcp,dns,FIN,45,23,1526,510,42.48,2,4,0,0,0,2,3,0,emp006,Frank,37.84,No,Normal activity,72.99%,2025-08-07T08:52:33.594075,,
+12.77,tcp,http,FIN,47,18,776,822,42.07,9,5,0,0,0,4,9,0,emp023,Wendy,35.15,No,Normal activity,66.99%,2025-08-07T08:52:36.665881,,
+29.68,tcp,dns,FIN,32,29,1519,1067,21.14,9,1,0,0,1,6,3,0,emp021,Uma,39.61,Yes,Moderate risk behavior detected,76.91%,2025-08-07T08:52:39.734460,,
+29.76,tcp,http,FIN,21,13,1831,1552,14.64,1,5,0,0,0,8,3,0,emp014,Nate,32.28,No,Normal activity,60.63%,2025-08-07T08:52:42.793991,,
+26.21,tcp,http,ESTABLISHED,45,29,1428,1437,27.72,2,3,0,0,1,5,10,0,emp020,Tina,37.0,No,Normal activity,71.12%,2025-08-07T08:52:45.839168,,
+11.66,udp,dns,ESTABLISHED,28,17,503,562,41.35,8,3,0,0,0,7,9,0,emp021,Uma,43.21,Yes,High risk behavior detected,84.91%,2025-08-07T08:52:48.892658,Suspicious Login Activity,al03
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T09:26:16.451790,Unauthorized File Access,al03
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T09:26:19.516003,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T09:26:22.584976,Suspicious Login Activity,al01
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-07T09:26:25.658850,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-07T09:26:28.720702,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-07T09:26:31.785935,Unauthorized File Access,al02
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-07T09:26:34.852658,Suspicious Login Activity,al01
+22.34,tcp,http,FIN,11,48,1445,1767,8.37,10,5,0,0,1,2,10,0,emp025,Yara,39.33,Yes,Moderate risk behavior detected,76.28%,2025-08-07T09:26:37.921340,,
+28.5,udp,http,ESTABLISHED,17,38,780,1715,33.62,7,4,0,0,0,6,9,0,emp009,Ivy,42.08,Yes,High risk behavior detected,82.39%,2025-08-07T09:26:40.981729,Unauthorized File Access,al01
+23.76,udp,http,FIN,17,29,752,1112,41.75,3,1,0,0,2,9,6,0,emp019,Sam,38.03,No,Normal activity,73.39%,2025-08-07T09:26:44.047924,,
+8.12,udp,http,FIN,10,17,1885,1627,23.6,10,4,0,0,1,5,1,0,emp014,Nate,43.54,Yes,High risk behavior detected,85.64%,2025-08-07T09:26:47.116096,Privilege Escalation Attempt,al03
+24.94,udp,http,FIN,43,22,1022,591,43.77,5,1,0,0,2,7,1,0,emp017,Quinn,41.72,Yes,High risk behavior detected,81.61%,2025-08-07T09:26:50.169441,Privilege Escalation Attempt,al01
+1.34,icmp,ftp,INT,87,90,8011,6258,229.17,12,13,1,5,9,22,28,1,emp016,Paul,29.51,No,Normal activity,54.46%,2025-08-07T09:26:53.230036,,
+27.75,tcp,http,ESTABLISHED,28,44,1722,1400,20.71,3,4,0,0,2,1,6,0,emp003,Charlie,37.28,No,Normal activity,71.74%,2025-08-07T09:26:56.283422,,
+12.64,udp,http,ESTABLISHED,10,37,880,891,49.94,10,4,0,0,2,10,9,0,emp011,Kate,41.33,Yes,High risk behavior detected,80.73%,2025-08-07T09:26:59.348255,Privilege Escalation Attempt,al02
+11.94,udp,http,FIN,14,47,1581,1117,33.83,7,5,0,0,2,1,8,0,emp007,Grace,38.26,No,Normal activity,73.91%,2025-08-07T09:27:02.411877,,
+24.18,tcp,dns,FIN,22,12,1748,1322,46.36,3,4,0,0,1,6,2,0,emp016,Paul,40.9,Yes,Moderate risk behavior detected,79.78%,2025-08-07T09:27:05.476449,,
+0.34,icmp,ssh,INT,91,93,8530,9557,200.28,17,15,1,8,6,23,24,1,emp015,Olive,28.8,No,Normal activity,52.9%,2025-08-07T09:27:08.539074,,
+6.44,tcp,dns,ESTABLISHED,24,46,907,1959,15.2,3,5,0,0,2,9,8,0,emp025,Yara,40.95,Yes,Moderate risk behavior detected,79.89%,2025-08-07T09:27:11.602355,,
+4.27,icmp,ftp,INT,83,96,6832,9256,506.81,20,18,1,8,9,25,25,1,emp022,Victor,29.5,No,Normal activity,54.44%,2025-08-07T09:27:14.666585,,
+3.5,icmp,ssh,CON,97,91,5387,5349,760.02,12,10,1,9,5,26,28,1,emp008,Hank,29.23,No,Normal activity,53.85%,2025-08-07T09:27:17.729498,,
+17.01,tcp,http,ESTABLISHED,15,26,775,1303,38.91,9,2,0,0,0,3,10,0,emp007,Grace,39.34,Yes,Moderate risk behavior detected,76.3%,2025-08-07T09:27:20.794567,,
+23.32,tcp,dns,ESTABLISHED,10,21,1523,699,42.21,2,5,0,0,0,9,8,0,emp007,Grace,37.0,No,Normal activity,71.12%,2025-08-07T09:27:23.858568,,
+29.27,udp,dns,ESTABLISHED,19,14,1537,977,42.57,6,1,0,0,0,6,1,0,emp004,David,46.96,Yes,High risk behavior detected,93.24%,2025-08-07T09:27:26.920890,Suspicious Login Activity,al01
+15.66,tcp,http,FIN,34,10,1897,1201,39.7,6,2,0,0,2,6,10,0,emp020,Tina,39.12,Yes,Moderate risk behavior detected,75.83%,2025-08-07T09:27:29.984936,,
+2.95,icmp,ftp,CON,83,94,8940,9162,436.1,14,19,1,10,5,23,24,1,emp012,Leo,30.77,No,Normal activity,57.27%,2025-08-07T09:27:33.050778,,
+18.05,tcp,dns,FIN,16,23,1064,908,22.58,1,1,0,0,1,2,2,0,emp017,Quinn,44.3,Yes,High risk behavior detected,87.33%,2025-08-07T09:27:36.114532,Unauthorized File Access,al03
+28.55,udp,dns,FIN,40,40,1647,1893,22.6,6,5,0,0,2,2,6,0,emp025,Yara,42.03,Yes,High risk behavior detected,82.28%,2025-08-07T09:27:39.174649,Privilege Escalation Attempt,al02
+27.32,udp,dns,ESTABLISHED,48,39,1478,1761,24.59,4,4,0,0,1,10,4,0,emp005,Eve,44.0,Yes,High risk behavior detected,86.66%,2025-08-07T09:27:42.233867,Suspicious Login Activity,al01
+26.38,udp,dns,FIN,39,28,1536,1792,36.73,8,1,0,0,2,10,9,0,emp022,Victor,42.38,Yes,High risk behavior detected,83.07%,2025-08-07T09:27:45.296999,Unauthorized File Access,al03
+14.36,tcp,http,FIN,43,41,538,615,19.67,3,4,0,0,1,6,6,0,emp009,Ivy,35.14,No,Normal activity,66.98%,2025-08-07T09:27:48.366866,,
+2.41,icmp,ssh,CON,90,95,5290,9383,480.01,17,17,1,9,5,25,28,1,emp019,Sam,29.9,No,Normal activity,55.33%,2025-08-07T09:27:51.421842,,
+2.07,icmp,ftp,INT,91,96,8478,8672,236.77,12,20,1,7,8,22,23,1,emp007,Grace,29.13,No,Normal activity,53.63%,2025-08-07T09:27:54.476026,,
+8.34,tcp,http,ESTABLISHED,10,22,1090,634,40.34,4,2,0,0,2,4,3,0,emp003,Charlie,41.58,Yes,High risk behavior detected,81.28%,2025-08-07T09:27:57.547142,Unauthorized File Access,al03
+1.29,icmp,ssh,INT,83,94,7426,7736,833.73,11,18,1,8,6,25,22,1,emp019,Sam,28.36,No,Normal activity,51.92%,2025-08-07T09:28:00.611171,,
+9.15,tcp,http,ESTABLISHED,33,25,846,1715,20.21,1,5,0,0,2,6,10,0,emp006,Frank,39.12,Yes,Moderate risk behavior detected,75.82%,2025-08-07T09:28:03.680616,,
+19.45,tcp,dns,FIN,46,16,1578,1695,20.29,5,1,0,0,2,10,9,0,emp003,Charlie,38.25,No,Normal activity,73.89%,2025-08-07T09:28:06.752934,,
+20.73,tcp,dns,ESTABLISHED,11,24,567,1418,14.2,4,2,0,0,1,2,2,0,emp017,Quinn,43.65,Yes,High risk behavior detected,85.89%,2025-08-07T09:28:09.820675,Database Connection Anomaly,al03
+14.9,udp,dns,ESTABLISHED,46,28,1209,878,17.97,1,3,0,0,1,4,1,0,emp015,Olive,45.81,Yes,High risk behavior detected,90.69%,2025-08-07T09:28:12.874093,Database Connection Anomaly,al02
+9.33,tcp,http,FIN,43,16,1005,1321,27.12,4,5,0,0,2,4,5,0,emp006,Frank,38.24,No,Normal activity,73.87%,2025-08-07T09:28:15.933315,,
+17.65,udp,dns,FIN,33,46,1171,1050,16.28,3,3,0,0,0,6,10,0,emp004,David,42.32,Yes,High risk behavior detected,82.93%,2025-08-07T09:28:18.989421,Database Connection Anomaly,al03
+16.11,udp,dns,FIN,23,28,855,1476,43.8,9,2,0,0,2,7,6,0,emp014,Nate,43.0,Yes,High risk behavior detected,84.44%,2025-08-07T09:28:22.049213,Database Connection Anomaly,al03
+9.19,udp,http,FIN,49,47,1586,1355,44.69,3,5,0,0,0,9,1,0,emp009,Ivy,40.76,Yes,Moderate risk behavior detected,79.46%,2025-08-07T09:28:25.108336,,
+24.59,tcp,http,FIN,44,35,1630,1028,21.61,8,5,0,0,2,1,7,0,emp019,Sam,36.3,No,Normal activity,69.55%,2025-08-07T09:28:28.168079,,
+8.6,tcp,dns,FIN,45,23,1526,510,42.48,2,4,0,0,0,2,3,0,emp006,Frank,37.84,No,Normal activity,72.99%,2025-08-07T09:28:31.224830,,
+12.77,tcp,http,FIN,47,18,776,822,42.07,9,5,0,0,0,4,9,0,emp023,Wendy,35.15,No,Normal activity,66.99%,2025-08-07T09:28:34.279988,,
+29.68,tcp,dns,FIN,32,29,1519,1067,21.14,9,1,0,0,1,6,3,0,emp021,Uma,39.61,Yes,Moderate risk behavior detected,76.91%,2025-08-07T09:28:37.344126,,
+29.76,tcp,http,FIN,21,13,1831,1552,14.64,1,5,0,0,0,8,3,0,emp014,Nate,32.28,No,Normal activity,60.63%,2025-08-07T09:28:40.399651,,
+26.21,tcp,http,ESTABLISHED,45,29,1428,1437,27.72,2,3,0,0,1,5,10,0,emp020,Tina,37.0,No,Normal activity,71.12%,2025-08-07T09:28:43.459711,,
+11.66,udp,dns,ESTABLISHED,28,17,503,562,41.35,8,3,0,0,0,7,9,0,emp021,Uma,43.21,Yes,High risk behavior detected,84.91%,2025-08-07T09:28:46.524877,Database Connection Anomaly,al01
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T09:33:01.814830,Privilege Escalation Attempt,al01
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T09:33:04.876394,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T09:33:07.932131,Unauthorized File Access,al04
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-07T09:33:10.988218,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-07T09:33:14.047418,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-07T09:33:17.102023,Privilege Escalation Attempt,al01
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-07T09:33:20.157291,Suspicious Login Activity,al01
+22.34,tcp,http,FIN,11,48,1445,1767,8.37,10,5,0,0,1,2,10,0,emp025,Yara,39.33,Yes,Moderate risk behavior detected,76.28%,2025-08-07T09:33:23.219868,,
+28.5,udp,http,ESTABLISHED,17,38,780,1715,33.62,7,4,0,0,0,6,9,0,emp009,Ivy,42.08,Yes,High risk behavior detected,82.39%,2025-08-07T09:33:26.283166,Database Connection Anomaly,al01
+23.76,udp,http,FIN,17,29,752,1112,41.75,3,1,0,0,2,9,6,0,emp019,Sam,38.03,No,Normal activity,73.39%,2025-08-07T09:33:29.351965,,
+8.12,udp,http,FIN,10,17,1885,1627,23.6,10,4,0,0,1,5,1,0,emp014,Nate,43.54,Yes,High risk behavior detected,85.64%,2025-08-07T09:33:32.412978,Privilege Escalation Attempt,al03
+24.94,udp,http,FIN,43,22,1022,591,43.77,5,1,0,0,2,7,1,0,emp017,Quinn,41.72,Yes,High risk behavior detected,81.61%,2025-08-07T09:33:35.473531,Suspicious Login Activity,al02
+1.34,icmp,ftp,INT,87,90,8011,6258,229.17,12,13,1,5,9,22,28,1,emp016,Paul,29.51,No,Normal activity,54.46%,2025-08-07T09:33:38.520410,,
+27.75,tcp,http,ESTABLISHED,28,44,1722,1400,20.71,3,4,0,0,2,1,6,0,emp003,Charlie,37.28,No,Normal activity,71.74%,2025-08-07T09:33:41.582209,,
+12.64,udp,http,ESTABLISHED,10,37,880,891,49.94,10,4,0,0,2,10,9,0,emp011,Kate,41.33,Yes,High risk behavior detected,80.73%,2025-08-07T09:33:44.641077,Database Connection Anomaly,al02
+11.94,udp,http,FIN,14,47,1581,1117,33.83,7,5,0,0,2,1,8,0,emp007,Grace,38.26,No,Normal activity,73.91%,2025-08-07T09:33:47.706970,,
+24.18,tcp,dns,FIN,22,12,1748,1322,46.36,3,4,0,0,1,6,2,0,emp016,Paul,40.9,Yes,Moderate risk behavior detected,79.78%,2025-08-07T09:33:50.766789,,
+0.34,icmp,ssh,INT,91,93,8530,9557,200.28,17,15,1,8,6,23,24,1,emp015,Olive,28.8,No,Normal activity,52.9%,2025-08-07T09:33:53.829855,,
+6.44,tcp,dns,ESTABLISHED,24,46,907,1959,15.2,3,5,0,0,2,9,8,0,emp025,Yara,40.95,Yes,Moderate risk behavior detected,79.89%,2025-08-07T09:33:56.888354,,
+4.27,icmp,ftp,INT,83,96,6832,9256,506.81,20,18,1,8,9,25,25,1,emp022,Victor,29.5,No,Normal activity,54.44%,2025-08-07T09:33:59.946803,,
+3.5,icmp,ssh,CON,97,91,5387,5349,760.02,12,10,1,9,5,26,28,1,emp008,Hank,29.23,No,Normal activity,53.85%,2025-08-07T09:34:03.016197,,
+17.01,tcp,http,ESTABLISHED,15,26,775,1303,38.91,9,2,0,0,0,3,10,0,emp007,Grace,39.34,Yes,Moderate risk behavior detected,76.3%,2025-08-07T09:34:06.080225,,
+23.32,tcp,dns,ESTABLISHED,10,21,1523,699,42.21,2,5,0,0,0,9,8,0,emp007,Grace,37.0,No,Normal activity,71.12%,2025-08-07T09:34:09.142871,,
+29.27,udp,dns,ESTABLISHED,19,14,1537,977,42.57,6,1,0,0,0,6,1,0,emp004,David,46.96,Yes,High risk behavior detected,93.24%,2025-08-07T09:34:12.199368,Privilege Escalation Attempt,al01
+15.66,tcp,http,FIN,34,10,1897,1201,39.7,6,2,0,0,2,6,10,0,emp020,Tina,39.12,Yes,Moderate risk behavior detected,75.83%,2025-08-07T09:34:15.261033,,
+2.95,icmp,ftp,CON,83,94,8940,9162,436.1,14,19,1,10,5,23,24,1,emp012,Leo,30.77,No,Normal activity,57.27%,2025-08-07T09:34:18.318024,,
+18.05,tcp,dns,FIN,16,23,1064,908,22.58,1,1,0,0,1,2,2,0,emp017,Quinn,44.3,Yes,High risk behavior detected,87.33%,2025-08-07T09:34:21.375543,Suspicious Login Activity,al03
+28.55,udp,dns,FIN,40,40,1647,1893,22.6,6,5,0,0,2,2,6,0,emp025,Yara,42.03,Yes,High risk behavior detected,82.28%,2025-08-07T09:34:24.435028,Privilege Escalation Attempt,al04
+27.32,udp,dns,ESTABLISHED,48,39,1478,1761,24.59,4,4,0,0,1,10,4,0,emp005,Eve,44.0,Yes,High risk behavior detected,86.66%,2025-08-07T09:34:27.487309,Privilege Escalation Attempt,al03
+26.38,udp,dns,FIN,39,28,1536,1792,36.73,8,1,0,0,2,10,9,0,emp022,Victor,42.38,Yes,High risk behavior detected,83.07%,2025-08-07T09:34:30.547741,Database Connection Anomaly,al01
+14.36,tcp,http,FIN,43,41,538,615,19.67,3,4,0,0,1,6,6,0,emp009,Ivy,35.14,No,Normal activity,66.98%,2025-08-07T09:34:33.603079,,
+2.41,icmp,ssh,CON,90,95,5290,9383,480.01,17,17,1,9,5,25,28,1,emp019,Sam,29.9,No,Normal activity,55.33%,2025-08-07T09:34:36.671435,,
+2.07,icmp,ftp,INT,91,96,8478,8672,236.77,12,20,1,7,8,22,23,1,emp007,Grace,29.13,No,Normal activity,53.63%,2025-08-07T09:34:39.732733,,
+8.34,tcp,http,ESTABLISHED,10,22,1090,634,40.34,4,2,0,0,2,4,3,0,emp003,Charlie,41.58,Yes,High risk behavior detected,81.28%,2025-08-07T09:34:42.792537,Unauthorized File Access,al03
+1.29,icmp,ssh,INT,83,94,7426,7736,833.73,11,18,1,8,6,25,22,1,emp019,Sam,28.36,No,Normal activity,51.92%,2025-08-07T09:34:45.850250,,
+9.15,tcp,http,ESTABLISHED,33,25,846,1715,20.21,1,5,0,0,2,6,10,0,emp006,Frank,39.12,Yes,Moderate risk behavior detected,75.82%,2025-08-07T09:34:48.902578,,
+19.45,tcp,dns,FIN,46,16,1578,1695,20.29,5,1,0,0,2,10,9,0,emp003,Charlie,38.25,No,Normal activity,73.89%,2025-08-07T09:34:51.970693,,
+20.73,tcp,dns,ESTABLISHED,11,24,567,1418,14.2,4,2,0,0,1,2,2,0,emp017,Quinn,43.65,Yes,High risk behavior detected,85.89%,2025-08-07T09:34:55.019720,Suspicious Login Activity,al04
+14.9,udp,dns,ESTABLISHED,46,28,1209,878,17.97,1,3,0,0,1,4,1,0,emp015,Olive,45.81,Yes,High risk behavior detected,90.69%,2025-08-07T09:34:58.080868,Database Connection Anomaly,al02
+9.33,tcp,http,FIN,43,16,1005,1321,27.12,4,5,0,0,2,4,5,0,emp006,Frank,38.24,No,Normal activity,73.87%,2025-08-07T09:35:01.136040,,
+17.65,udp,dns,FIN,33,46,1171,1050,16.28,3,3,0,0,0,6,10,0,emp004,David,42.32,Yes,High risk behavior detected,82.93%,2025-08-07T09:35:04.198602,Suspicious Login Activity,al01
+16.11,udp,dns,FIN,23,28,855,1476,43.8,9,2,0,0,2,7,6,0,emp014,Nate,43.0,Yes,High risk behavior detected,84.44%,2025-08-07T09:35:07.262339,Unauthorized File Access,al02
+9.19,udp,http,FIN,49,47,1586,1355,44.69,3,5,0,0,0,9,1,0,emp009,Ivy,40.76,Yes,Moderate risk behavior detected,79.46%,2025-08-07T09:35:10.322704,,
+24.59,tcp,http,FIN,44,35,1630,1028,21.61,8,5,0,0,2,1,7,0,emp019,Sam,36.3,No,Normal activity,69.55%,2025-08-07T09:35:13.387765,,
+8.6,tcp,dns,FIN,45,23,1526,510,42.48,2,4,0,0,0,2,3,0,emp006,Frank,37.84,No,Normal activity,72.99%,2025-08-07T09:35:16.444670,,
+12.77,tcp,http,FIN,47,18,776,822,42.07,9,5,0,0,0,4,9,0,emp023,Wendy,35.15,No,Normal activity,66.99%,2025-08-07T09:35:19.500067,,
+29.68,tcp,dns,FIN,32,29,1519,1067,21.14,9,1,0,0,1,6,3,0,emp021,Uma,39.61,Yes,Moderate risk behavior detected,76.91%,2025-08-07T09:35:22.559443,,
+29.76,tcp,http,FIN,21,13,1831,1552,14.64,1,5,0,0,0,8,3,0,emp014,Nate,32.28,No,Normal activity,60.63%,2025-08-07T09:35:25.614507,,
+26.21,tcp,http,ESTABLISHED,45,29,1428,1437,27.72,2,3,0,0,1,5,10,0,emp020,Tina,37.0,No,Normal activity,71.12%,2025-08-07T09:35:28.673771,,
+11.66,udp,dns,ESTABLISHED,28,17,503,562,41.35,8,3,0,0,0,7,9,0,emp021,Uma,43.21,Yes,High risk behavior detected,84.91%,2025-08-07T09:35:31.739969,Privilege Escalation Attempt,al03
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T09:54:25.600191,Unauthorized File Access,al03
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T09:54:28.660849,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T09:54:31.721469,Suspicious Login Activity,al02
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-07T09:54:34.775909,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-07T09:54:37.833399,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-07T09:54:40.889715,Unauthorized File Access,al01
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-07T09:54:43.946799,Database Connection Anomaly,al03
+22.34,tcp,http,FIN,11,48,1445,1767,8.37,10,5,0,0,1,2,10,0,emp025,Yara,39.33,Yes,Moderate risk behavior detected,76.28%,2025-08-07T09:54:47.008046,,
+28.5,udp,http,ESTABLISHED,17,38,780,1715,33.62,7,4,0,0,0,6,9,0,emp009,Ivy,42.08,Yes,High risk behavior detected,82.39%,2025-08-07T09:54:50.068278,Privilege Escalation Attempt,al01
+23.76,udp,http,FIN,17,29,752,1112,41.75,3,1,0,0,2,9,6,0,emp019,Sam,38.03,No,Normal activity,73.39%,2025-08-07T09:54:53.124005,,
+8.12,udp,http,FIN,10,17,1885,1627,23.6,10,4,0,0,1,5,1,0,emp014,Nate,43.54,Yes,High risk behavior detected,85.64%,2025-08-07T09:54:56.190892,Database Connection Anomaly,al03
+24.94,udp,http,FIN,43,22,1022,591,43.77,5,1,0,0,2,7,1,0,emp017,Quinn,41.72,Yes,High risk behavior detected,81.61%,2025-08-07T09:54:59.267496,Suspicious Login Activity,al02
+1.34,icmp,ftp,INT,87,90,8011,6258,229.17,12,13,1,5,9,22,28,1,emp016,Paul,29.51,No,Normal activity,54.46%,2025-08-07T09:55:02.344911,,
+27.75,tcp,http,ESTABLISHED,28,44,1722,1400,20.71,3,4,0,0,2,1,6,0,emp003,Charlie,37.28,No,Normal activity,71.74%,2025-08-07T09:55:05.407053,,
+12.64,udp,http,ESTABLISHED,10,37,880,891,49.94,10,4,0,0,2,10,9,0,emp011,Kate,41.33,Yes,High risk behavior detected,80.73%,2025-08-07T09:55:08.473956,Unauthorized File Access,al01
+11.94,udp,http,FIN,14,47,1581,1117,33.83,7,5,0,0,2,1,8,0,emp007,Grace,38.26,No,Normal activity,73.91%,2025-08-07T09:55:11.532910,,
+24.18,tcp,dns,FIN,22,12,1748,1322,46.36,3,4,0,0,1,6,2,0,emp016,Paul,40.9,Yes,Moderate risk behavior detected,79.78%,2025-08-07T09:55:14.598569,,
+0.34,icmp,ssh,INT,91,93,8530,9557,200.28,17,15,1,8,6,23,24,1,emp015,Olive,28.8,No,Normal activity,52.9%,2025-08-07T09:55:17.653561,,
+6.44,tcp,dns,ESTABLISHED,24,46,907,1959,15.2,3,5,0,0,2,9,8,0,emp025,Yara,40.95,Yes,Moderate risk behavior detected,79.89%,2025-08-07T09:55:20.694980,,
+4.27,icmp,ftp,INT,83,96,6832,9256,506.81,20,18,1,8,9,25,25,1,emp022,Victor,29.5,No,Normal activity,54.44%,2025-08-07T09:55:23.757740,,
+3.5,icmp,ssh,CON,97,91,5387,5349,760.02,12,10,1,9,5,26,28,1,emp008,Hank,29.23,No,Normal activity,53.85%,2025-08-07T09:55:26.797817,,
+17.01,tcp,http,ESTABLISHED,15,26,775,1303,38.91,9,2,0,0,0,3,10,0,emp007,Grace,39.34,Yes,Moderate risk behavior detected,76.3%,2025-08-07T09:55:29.851403,,
+23.32,tcp,dns,ESTABLISHED,10,21,1523,699,42.21,2,5,0,0,0,9,8,0,emp007,Grace,37.0,No,Normal activity,71.12%,2025-08-07T09:55:32.910804,,
+29.27,udp,dns,ESTABLISHED,19,14,1537,977,42.57,6,1,0,0,0,6,1,0,emp004,David,46.96,Yes,High risk behavior detected,93.24%,2025-08-07T09:55:35.967556,Database Connection Anomaly,al03
+15.66,tcp,http,FIN,34,10,1897,1201,39.7,6,2,0,0,2,6,10,0,emp020,Tina,39.12,Yes,Moderate risk behavior detected,75.83%,2025-08-07T09:55:39.035157,,
+2.95,icmp,ftp,CON,83,94,8940,9162,436.1,14,19,1,10,5,23,24,1,emp012,Leo,30.77,No,Normal activity,57.27%,2025-08-07T09:55:42.091760,,
+18.05,tcp,dns,FIN,16,23,1064,908,22.58,1,1,0,0,1,2,2,0,emp017,Quinn,44.3,Yes,High risk behavior detected,87.33%,2025-08-07T09:55:45.158220,Privilege Escalation Attempt,al03
+28.55,udp,dns,FIN,40,40,1647,1893,22.6,6,5,0,0,2,2,6,0,emp025,Yara,42.03,Yes,High risk behavior detected,82.28%,2025-08-07T09:55:48.217879,Suspicious Login Activity,al01
+27.32,udp,dns,ESTABLISHED,48,39,1478,1761,24.59,4,4,0,0,1,10,4,0,emp005,Eve,44.0,Yes,High risk behavior detected,86.66%,2025-08-07T09:55:51.279479,Database Connection Anomaly,al03
+26.38,udp,dns,FIN,39,28,1536,1792,36.73,8,1,0,0,2,10,9,0,emp022,Victor,42.38,Yes,High risk behavior detected,83.07%,2025-08-07T09:55:54.333303,Privilege Escalation Attempt,al02
+14.36,tcp,http,FIN,43,41,538,615,19.67,3,4,0,0,1,6,6,0,emp009,Ivy,35.14,No,Normal activity,66.98%,2025-08-07T09:55:57.404226,,
+2.41,icmp,ssh,CON,90,95,5290,9383,480.01,17,17,1,9,5,25,28,1,emp019,Sam,29.9,No,Normal activity,55.33%,2025-08-07T09:56:00.460879,,
+2.07,icmp,ftp,INT,91,96,8478,8672,236.77,12,20,1,7,8,22,23,1,emp007,Grace,29.13,No,Normal activity,53.63%,2025-08-07T09:56:03.537069,,
+8.34,tcp,http,ESTABLISHED,10,22,1090,634,40.34,4,2,0,0,2,4,3,0,emp003,Charlie,41.58,Yes,High risk behavior detected,81.28%,2025-08-07T09:56:06.599359,Database Connection Anomaly,al03
+1.29,icmp,ssh,INT,83,94,7426,7736,833.73,11,18,1,8,6,25,22,1,emp019,Sam,28.36,No,Normal activity,51.92%,2025-08-07T09:56:09.663509,,
+9.15,tcp,http,ESTABLISHED,33,25,846,1715,20.21,1,5,0,0,2,6,10,0,emp006,Frank,39.12,Yes,Moderate risk behavior detected,75.82%,2025-08-07T09:56:12.711881,,
+19.45,tcp,dns,FIN,46,16,1578,1695,20.29,5,1,0,0,2,10,9,0,emp003,Charlie,38.25,No,Normal activity,73.89%,2025-08-07T09:56:15.775901,,
+20.73,tcp,dns,ESTABLISHED,11,24,567,1418,14.2,4,2,0,0,1,2,2,0,emp017,Quinn,43.65,Yes,High risk behavior detected,85.89%,2025-08-07T09:56:18.822160,Suspicious Login Activity,al02
+14.9,udp,dns,ESTABLISHED,46,28,1209,878,17.97,1,3,0,0,1,4,1,0,emp015,Olive,45.81,Yes,High risk behavior detected,90.69%,2025-08-07T09:56:21.880447,Suspicious Login Activity,al01
+9.33,tcp,http,FIN,43,16,1005,1321,27.12,4,5,0,0,2,4,5,0,emp006,Frank,38.24,No,Normal activity,73.87%,2025-08-07T09:56:24.940780,,
+17.65,udp,dns,FIN,33,46,1171,1050,16.28,3,3,0,0,0,6,10,0,emp004,David,42.32,Yes,High risk behavior detected,82.93%,2025-08-07T09:56:28.001119,Unauthorized File Access,al02
+16.11,udp,dns,FIN,23,28,855,1476,43.8,9,2,0,0,2,7,6,0,emp014,Nate,43.0,Yes,High risk behavior detected,84.44%,2025-08-07T09:56:31.063692,Privilege Escalation Attempt,al01
+9.19,udp,http,FIN,49,47,1586,1355,44.69,3,5,0,0,0,9,1,0,emp009,Ivy,40.76,Yes,Moderate risk behavior detected,79.46%,2025-08-07T09:56:34.124646,,
+24.59,tcp,http,FIN,44,35,1630,1028,21.61,8,5,0,0,2,1,7,0,emp019,Sam,36.3,No,Normal activity,69.55%,2025-08-07T09:56:37.185193,,
+8.6,tcp,dns,FIN,45,23,1526,510,42.48,2,4,0,0,0,2,3,0,emp006,Frank,37.84,No,Normal activity,72.99%,2025-08-07T09:56:40.250880,,
+12.77,tcp,http,FIN,47,18,776,822,42.07,9,5,0,0,0,4,9,0,emp023,Wendy,35.15,No,Normal activity,66.99%,2025-08-07T09:56:43.307937,,
+29.68,tcp,dns,FIN,32,29,1519,1067,21.14,9,1,0,0,1,6,3,0,emp021,Uma,39.61,Yes,Moderate risk behavior detected,76.91%,2025-08-07T09:56:46.356219,,
+29.76,tcp,http,FIN,21,13,1831,1552,14.64,1,5,0,0,0,8,3,0,emp014,Nate,32.28,No,Normal activity,60.63%,2025-08-07T09:56:49.421934,,
+26.21,tcp,http,ESTABLISHED,45,29,1428,1437,27.72,2,3,0,0,1,5,10,0,emp020,Tina,37.0,No,Normal activity,71.12%,2025-08-07T09:56:52.483513,,
+11.66,udp,dns,ESTABLISHED,28,17,503,562,41.35,8,3,0,0,0,7,9,0,emp021,Uma,43.21,Yes,High risk behavior detected,84.91%,2025-08-07T09:56:55.538084,Database Connection Anomaly,al04
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-07T12:57:20.479782,Database Connection Anomaly,al04
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-07T12:57:23.588612,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-07T12:57:26.720031,Privilege Escalation Attempt,al01
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-07T12:57:29.838655,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-07T12:57:32.959439,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-07T12:57:36.068460,Privilege Escalation Attempt,al02
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-07T12:57:39.188255,Database Connection Anomaly,al04
+22.34,tcp,http,FIN,11,48,1445,1767,8.37,10,5,0,0,1,2,10,0,emp025,Yara,39.33,Yes,Moderate risk behavior detected,76.28%,2025-08-07T12:57:42.303643,,
+28.5,udp,http,ESTABLISHED,17,38,780,1715,33.62,7,4,0,0,0,6,9,0,emp009,Ivy,42.08,Yes,High risk behavior detected,82.39%,2025-08-07T12:57:45.388382,Privilege Escalation Attempt,al04
+23.76,udp,http,FIN,17,29,752,1112,41.75,3,1,0,0,2,9,6,0,emp019,Sam,38.03,No,Normal activity,73.39%,2025-08-07T12:57:48.516422,,
+8.12,udp,http,FIN,10,17,1885,1627,23.6,10,4,0,0,1,5,1,0,emp014,Nate,43.54,Yes,High risk behavior detected,85.64%,2025-08-07T12:57:51.627867,Suspicious Login Activity,al03
+24.94,udp,http,FIN,43,22,1022,591,43.77,5,1,0,0,2,7,1,0,emp017,Quinn,41.72,Yes,High risk behavior detected,81.61%,2025-08-07T12:57:54.727376,Privilege Escalation Attempt,al04
+1.34,icmp,ftp,INT,87,90,8011,6258,229.17,12,13,1,5,9,22,28,1,emp016,Paul,29.51,No,Normal activity,54.46%,2025-08-07T12:57:57.838124,,
+27.75,tcp,http,ESTABLISHED,28,44,1722,1400,20.71,3,4,0,0,2,1,6,0,emp003,Charlie,37.28,No,Normal activity,71.74%,2025-08-07T12:58:00.954356,,
+12.64,udp,http,ESTABLISHED,10,37,880,891,49.94,10,4,0,0,2,10,9,0,emp011,Kate,41.33,Yes,High risk behavior detected,80.73%,2025-08-07T12:58:04.059737,Privilege Escalation Attempt,al02
+11.94,udp,http,FIN,14,47,1581,1117,33.83,7,5,0,0,2,1,8,0,emp007,Grace,38.26,No,Normal activity,73.91%,2025-08-07T12:58:07.167934,,
+24.18,tcp,dns,FIN,22,12,1748,1322,46.36,3,4,0,0,1,6,2,0,emp016,Paul,40.9,Yes,Moderate risk behavior detected,79.78%,2025-08-07T12:58:10.264732,,
+0.34,icmp,ssh,INT,91,93,8530,9557,200.28,17,15,1,8,6,23,24,1,emp015,Olive,28.8,No,Normal activity,52.9%,2025-08-07T12:58:13.366117,,
+6.44,tcp,dns,ESTABLISHED,24,46,907,1959,15.2,3,5,0,0,2,9,8,0,emp025,Yara,40.95,Yes,Moderate risk behavior detected,79.89%,2025-08-07T12:58:16.470571,,
+4.27,icmp,ftp,INT,83,96,6832,9256,506.81,20,18,1,8,9,25,25,1,emp022,Victor,29.5,No,Normal activity,54.44%,2025-08-07T12:58:19.612514,,
+3.5,icmp,ssh,CON,97,91,5387,5349,760.02,12,10,1,9,5,26,28,1,emp008,Hank,29.23,No,Normal activity,53.85%,2025-08-07T12:58:22.722682,,
+17.01,tcp,http,ESTABLISHED,15,26,775,1303,38.91,9,2,0,0,0,3,10,0,emp007,Grace,39.34,Yes,Moderate risk behavior detected,76.3%,2025-08-07T12:58:25.816709,,
+23.32,tcp,dns,ESTABLISHED,10,21,1523,699,42.21,2,5,0,0,0,9,8,0,emp007,Grace,37.0,No,Normal activity,71.12%,2025-08-07T12:58:28.916607,,
+29.27,udp,dns,ESTABLISHED,19,14,1537,977,42.57,6,1,0,0,0,6,1,0,emp004,David,46.96,Yes,High risk behavior detected,93.24%,2025-08-07T12:58:32.009179,Privilege Escalation Attempt,al04
+15.66,tcp,http,FIN,34,10,1897,1201,39.7,6,2,0,0,2,6,10,0,emp020,Tina,39.12,Yes,Moderate risk behavior detected,75.83%,2025-08-07T12:58:35.113684,,
+2.95,icmp,ftp,CON,83,94,8940,9162,436.1,14,19,1,10,5,23,24,1,emp012,Leo,30.77,No,Normal activity,57.27%,2025-08-07T12:58:45.096804,,
+18.05,tcp,dns,FIN,16,23,1064,908,22.58,1,1,0,0,1,2,2,0,emp017,Quinn,44.3,Yes,High risk behavior detected,87.33%,2025-08-07T12:58:48.199446,Privilege Escalation Attempt,al01
+28.55,udp,dns,FIN,40,40,1647,1893,22.6,6,5,0,0,2,2,6,0,emp025,Yara,42.03,Yes,High risk behavior detected,82.28%,2025-08-07T12:58:51.303748,Unauthorized File Access,al01
+27.32,udp,dns,ESTABLISHED,48,39,1478,1761,24.59,4,4,0,0,1,10,4,0,emp005,Eve,44.0,Yes,High risk behavior detected,86.66%,2025-08-07T12:58:54.438577,Unauthorized File Access,al03
+26.38,udp,dns,FIN,39,28,1536,1792,36.73,8,1,0,0,2,10,9,0,emp022,Victor,42.38,Yes,High risk behavior detected,83.07%,2025-08-07T12:58:57.552042,Unauthorized File Access,al01
+14.36,tcp,http,FIN,43,41,538,615,19.67,3,4,0,0,1,6,6,0,emp009,Ivy,35.14,No,Normal activity,66.98%,2025-08-07T12:59:00.646503,,
+2.41,icmp,ssh,CON,90,95,5290,9383,480.01,17,17,1,9,5,25,28,1,emp019,Sam,29.9,No,Normal activity,55.33%,2025-08-07T12:59:03.758967,,
+2.07,icmp,ftp,INT,91,96,8478,8672,236.77,12,20,1,7,8,22,23,1,emp007,Grace,29.13,No,Normal activity,53.63%,2025-08-07T12:59:06.873976,,
+8.34,tcp,http,ESTABLISHED,10,22,1090,634,40.34,4,2,0,0,2,4,3,0,emp003,Charlie,41.58,Yes,High risk behavior detected,81.28%,2025-08-07T12:59:09.990304,Unauthorized File Access,al01
+1.29,icmp,ssh,INT,83,94,7426,7736,833.73,11,18,1,8,6,25,22,1,emp019,Sam,28.36,No,Normal activity,51.92%,2025-08-07T12:59:13.097028,,
+9.15,tcp,http,ESTABLISHED,33,25,846,1715,20.21,1,5,0,0,2,6,10,0,emp006,Frank,39.12,Yes,Moderate risk behavior detected,75.82%,2025-08-07T12:59:16.206962,,
+19.45,tcp,dns,FIN,46,16,1578,1695,20.29,5,1,0,0,2,10,9,0,emp003,Charlie,38.25,No,Normal activity,73.89%,2025-08-07T12:59:19.317260,,
+20.73,tcp,dns,ESTABLISHED,11,24,567,1418,14.2,4,2,0,0,1,2,2,0,emp017,Quinn,43.65,Yes,High risk behavior detected,85.89%,2025-08-07T12:59:22.435499,Database Connection Anomaly,al04
+14.9,udp,dns,ESTABLISHED,46,28,1209,878,17.97,1,3,0,0,1,4,1,0,emp015,Olive,45.81,Yes,High risk behavior detected,90.69%,2025-08-07T12:59:25.548156,Unauthorized File Access,al02
+9.33,tcp,http,FIN,43,16,1005,1321,27.12,4,5,0,0,2,4,5,0,emp006,Frank,38.24,No,Normal activity,73.87%,2025-08-07T12:59:28.655745,,
+17.65,udp,dns,FIN,33,46,1171,1050,16.28,3,3,0,0,0,6,10,0,emp004,David,42.32,Yes,High risk behavior detected,82.93%,2025-08-07T12:59:31.755766,Privilege Escalation Attempt,al03
+16.11,udp,dns,FIN,23,28,855,1476,43.8,9,2,0,0,2,7,6,0,emp014,Nate,43.0,Yes,High risk behavior detected,84.44%,2025-08-07T12:59:34.849868,Database Connection Anomaly,al03
+9.19,udp,http,FIN,49,47,1586,1355,44.69,3,5,0,0,0,9,1,0,emp009,Ivy,40.76,Yes,Moderate risk behavior detected,79.46%,2025-08-07T12:59:37.959301,,
+24.59,tcp,http,FIN,44,35,1630,1028,21.61,8,5,0,0,2,1,7,0,emp019,Sam,36.3,No,Normal activity,69.55%,2025-08-07T12:59:41.083197,,
+8.6,tcp,dns,FIN,45,23,1526,510,42.48,2,4,0,0,0,2,3,0,emp006,Frank,37.84,No,Normal activity,72.99%,2025-08-07T12:59:44.193523,,
+12.77,tcp,http,FIN,47,18,776,822,42.07,9,5,0,0,0,4,9,0,emp023,Wendy,35.15,No,Normal activity,66.99%,2025-08-07T12:59:47.295211,,
+29.68,tcp,dns,FIN,32,29,1519,1067,21.14,9,1,0,0,1,6,3,0,emp021,Uma,39.61,Yes,Moderate risk behavior detected,76.91%,2025-08-07T12:59:50.424072,,
+29.76,tcp,http,FIN,21,13,1831,1552,14.64,1,5,0,0,0,8,3,0,emp014,Nate,32.28,No,Normal activity,60.63%,2025-08-07T12:59:53.523031,,
+26.21,tcp,http,ESTABLISHED,45,29,1428,1437,27.72,2,3,0,0,1,5,10,0,emp020,Tina,37.0,No,Normal activity,71.12%,2025-08-07T12:59:56.632838,,
+11.66,udp,dns,ESTABLISHED,28,17,503,562,41.35,8,3,0,0,0,7,9,0,emp021,Uma,43.21,Yes,High risk behavior detected,84.91%,2025-08-07T12:59:59.724051,Unauthorized File Access,al03
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-11T20:19:40.401026,Privilege Escalation Attempt,al02
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-11T20:19:43.511670,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-11T20:19:46.611477,Database Connection Anomaly,al02
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-11T20:19:49.710040,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-11T20:19:52.832030,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-11T20:19:55.940945,Privilege Escalation Attempt,al03
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-11T20:19:59.049330,Privilege Escalation Attempt,al03
+22.34,tcp,http,FIN,11,48,1445,1767,8.37,10,5,0,0,1,2,10,0,emp025,Yara,39.33,Yes,Moderate risk behavior detected,76.28%,2025-08-11T20:20:02.161212,,
+28.5,udp,http,ESTABLISHED,17,38,780,1715,33.62,7,4,0,0,0,6,9,0,emp009,Ivy,42.08,Yes,High risk behavior detected,82.39%,2025-08-11T20:20:05.255615,Privilege Escalation Attempt,al04
+23.76,udp,http,FIN,17,29,752,1112,41.75,3,1,0,0,2,9,6,0,emp019,Sam,38.03,No,Normal activity,73.39%,2025-08-11T20:20:08.359560,,
+8.12,udp,http,FIN,10,17,1885,1627,23.6,10,4,0,0,1,5,1,0,emp014,Nate,43.54,Yes,High risk behavior detected,85.64%,2025-08-11T20:20:11.470866,Database Connection Anomaly,al01
+24.94,udp,http,FIN,43,22,1022,591,43.77,5,1,0,0,2,7,1,0,emp017,Quinn,41.72,Yes,High risk behavior detected,81.61%,2025-08-11T20:20:14.585153,Suspicious Login Activity,al02
+1.34,icmp,ftp,INT,87,90,8011,6258,229.17,12,13,1,5,9,22,28,1,emp016,Paul,29.51,No,Normal activity,54.46%,2025-08-11T20:20:17.710276,,
+27.75,tcp,http,ESTABLISHED,28,44,1722,1400,20.71,3,4,0,0,2,1,6,0,emp003,Charlie,37.28,No,Normal activity,71.74%,2025-08-11T20:20:20.825658,,
+12.64,udp,http,ESTABLISHED,10,37,880,891,49.94,10,4,0,0,2,10,9,0,emp011,Kate,41.33,Yes,High risk behavior detected,80.73%,2025-08-11T20:20:23.934420,Privilege Escalation Attempt,al01
+11.94,udp,http,FIN,14,47,1581,1117,33.83,7,5,0,0,2,1,8,0,emp007,Grace,38.26,No,Normal activity,73.91%,2025-08-11T20:20:27.035315,,
+24.18,tcp,dns,FIN,22,12,1748,1322,46.36,3,4,0,0,1,6,2,0,emp016,Paul,40.9,Yes,Moderate risk behavior detected,79.78%,2025-08-11T20:20:30.126019,,
+0.34,icmp,ssh,INT,91,93,8530,9557,200.28,17,15,1,8,6,23,24,1,emp015,Olive,28.8,No,Normal activity,52.9%,2025-08-11T20:20:33.236019,,
+6.44,tcp,dns,ESTABLISHED,24,46,907,1959,15.2,3,5,0,0,2,9,8,0,emp025,Yara,40.95,Yes,Moderate risk behavior detected,79.89%,2025-08-11T20:20:36.333746,,
+4.27,icmp,ftp,INT,83,96,6832,9256,506.81,20,18,1,8,9,25,25,1,emp022,Victor,29.5,No,Normal activity,54.44%,2025-08-11T20:20:39.441372,,
+3.5,icmp,ssh,CON,97,91,5387,5349,760.02,12,10,1,9,5,26,28,1,emp008,Hank,29.23,No,Normal activity,53.85%,2025-08-11T20:20:42.550769,,
+17.01,tcp,http,ESTABLISHED,15,26,775,1303,38.91,9,2,0,0,0,3,10,0,emp007,Grace,39.34,Yes,Moderate risk behavior detected,76.3%,2025-08-11T20:20:45.660931,,
+23.32,tcp,dns,ESTABLISHED,10,21,1523,699,42.21,2,5,0,0,0,9,8,0,emp007,Grace,37.0,No,Normal activity,71.12%,2025-08-11T20:20:48.774108,,
+29.27,udp,dns,ESTABLISHED,19,14,1537,977,42.57,6,1,0,0,0,6,1,0,emp004,David,46.96,Yes,High risk behavior detected,93.24%,2025-08-11T20:20:51.874895,Unauthorized File Access,al02
+15.66,tcp,http,FIN,34,10,1897,1201,39.7,6,2,0,0,2,6,10,0,emp020,Tina,39.12,Yes,Moderate risk behavior detected,75.83%,2025-08-11T20:20:54.968497,,
+2.95,icmp,ftp,CON,83,94,8940,9162,436.1,14,19,1,10,5,23,24,1,emp012,Leo,30.77,No,Normal activity,57.27%,2025-08-11T20:20:58.069534,,
+18.05,tcp,dns,FIN,16,23,1064,908,22.58,1,1,0,0,1,2,2,0,emp017,Quinn,44.3,Yes,High risk behavior detected,87.33%,2025-08-11T20:21:01.165220,Suspicious Login Activity,al02
+28.55,udp,dns,FIN,40,40,1647,1893,22.6,6,5,0,0,2,2,6,0,emp025,Yara,42.03,Yes,High risk behavior detected,82.28%,2025-08-11T20:21:04.259547,Suspicious Login Activity,al01
+27.32,udp,dns,ESTABLISHED,48,39,1478,1761,24.59,4,4,0,0,1,10,4,0,emp005,Eve,44.0,Yes,High risk behavior detected,86.66%,2025-08-11T20:21:07.367439,Suspicious Login Activity,al01
+26.38,udp,dns,FIN,39,28,1536,1792,36.73,8,1,0,0,2,10,9,0,emp022,Victor,42.38,Yes,High risk behavior detected,83.07%,2025-08-11T20:21:10.456733,Unauthorized File Access,al02
+14.36,tcp,http,FIN,43,41,538,615,19.67,3,4,0,0,1,6,6,0,emp009,Ivy,35.14,No,Normal activity,66.98%,2025-08-11T20:21:13.553475,,
+2.41,icmp,ssh,CON,90,95,5290,9383,480.01,17,17,1,9,5,25,28,1,emp019,Sam,29.9,No,Normal activity,55.33%,2025-08-11T20:21:16.671533,,
+2.07,icmp,ftp,INT,91,96,8478,8672,236.77,12,20,1,7,8,22,23,1,emp007,Grace,29.13,No,Normal activity,53.63%,2025-08-11T20:21:19.788266,,
+8.34,tcp,http,ESTABLISHED,10,22,1090,634,40.34,4,2,0,0,2,4,3,0,emp003,Charlie,41.58,Yes,High risk behavior detected,81.28%,2025-08-11T20:21:22.881313,Database Connection Anomaly,al04
+1.29,icmp,ssh,INT,83,94,7426,7736,833.73,11,18,1,8,6,25,22,1,emp019,Sam,28.36,No,Normal activity,51.92%,2025-08-11T20:21:25.984026,,
+9.15,tcp,http,ESTABLISHED,33,25,846,1715,20.21,1,5,0,0,2,6,10,0,emp006,Frank,39.12,Yes,Moderate risk behavior detected,75.82%,2025-08-11T20:21:29.100371,,
+19.45,tcp,dns,FIN,46,16,1578,1695,20.29,5,1,0,0,2,10,9,0,emp003,Charlie,38.25,No,Normal activity,73.89%,2025-08-11T20:21:32.198145,,
+20.73,tcp,dns,ESTABLISHED,11,24,567,1418,14.2,4,2,0,0,1,2,2,0,emp017,Quinn,43.65,Yes,High risk behavior detected,85.89%,2025-08-11T20:21:35.308121,Database Connection Anomaly,al04
+14.9,udp,dns,ESTABLISHED,46,28,1209,878,17.97,1,3,0,0,1,4,1,0,emp015,Olive,45.81,Yes,High risk behavior detected,90.69%,2025-08-11T20:21:38.417662,Suspicious Login Activity,al04
+9.33,tcp,http,FIN,43,16,1005,1321,27.12,4,5,0,0,2,4,5,0,emp006,Frank,38.24,No,Normal activity,73.87%,2025-08-11T20:21:41.537832,,
+17.65,udp,dns,FIN,33,46,1171,1050,16.28,3,3,0,0,0,6,10,0,emp004,David,42.32,Yes,High risk behavior detected,82.93%,2025-08-11T20:21:44.661990,Privilege Escalation Attempt,al02
+16.11,udp,dns,FIN,23,28,855,1476,43.8,9,2,0,0,2,7,6,0,emp014,Nate,43.0,Yes,High risk behavior detected,84.44%,2025-08-11T20:21:47.761267,Database Connection Anomaly,al02
+9.19,udp,http,FIN,49,47,1586,1355,44.69,3,5,0,0,0,9,1,0,emp009,Ivy,40.76,Yes,Moderate risk behavior detected,79.46%,2025-08-11T20:21:50.860162,,
+24.59,tcp,http,FIN,44,35,1630,1028,21.61,8,5,0,0,2,1,7,0,emp019,Sam,36.3,No,Normal activity,69.55%,2025-08-11T20:21:53.993558,,
+8.6,tcp,dns,FIN,45,23,1526,510,42.48,2,4,0,0,0,2,3,0,emp006,Frank,37.84,No,Normal activity,72.99%,2025-08-11T20:21:57.216206,,
+12.77,tcp,http,FIN,47,18,776,822,42.07,9,5,0,0,0,4,9,0,emp023,Wendy,35.15,No,Normal activity,66.99%,2025-08-11T20:22:00.322836,,
+29.68,tcp,dns,FIN,32,29,1519,1067,21.14,9,1,0,0,1,6,3,0,emp021,Uma,39.61,Yes,Moderate risk behavior detected,76.91%,2025-08-11T20:22:03.438291,,
+29.76,tcp,http,FIN,21,13,1831,1552,14.64,1,5,0,0,0,8,3,0,emp014,Nate,32.28,No,Normal activity,60.63%,2025-08-11T20:22:06.556777,,
+26.21,tcp,http,ESTABLISHED,45,29,1428,1437,27.72,2,3,0,0,1,5,10,0,emp020,Tina,37.0,No,Normal activity,71.12%,2025-08-11T20:22:09.678944,,
+11.66,udp,dns,ESTABLISHED,28,17,503,562,41.35,8,3,0,0,0,7,9,0,emp021,Uma,43.21,Yes,High risk behavior detected,84.91%,2025-08-11T20:22:12.786331,Unauthorized File Access,al01
+6.0,udp,http,ESTABLISHED,21,19,1469,1449,39.57,1,3,0,0,2,8,1,0,emp001,Alice,45.8,Yes,High risk behavior detected,90.66%,2025-08-13T12:46:01.468480,Privilege Escalation Attempt,al03
+3.24,icmp,ftp,INT,86,97,7921,8772,565.99,15,14,1,10,9,30,20,1,emp012,Leo,29.58,No,Normal activity,54.61%,2025-08-13T12:46:04.568728,,
+29.9,udp,dns,FIN,34,23,917,1904,11.42,10,1,0,0,0,6,6,0,emp025,Yara,42.18,Yes,High risk behavior detected,82.63%,2025-08-13T12:46:07.688264,Suspicious Login Activity,al04
+10.76,tcp,http,FIN,32,27,1377,1981,22.72,3,2,0,0,2,2,4,0,emp016,Paul,38.92,Yes,Moderate risk behavior detected,75.37%,2025-08-13T12:46:10.802672,,
+8.46,tcp,http,FIN,20,28,1645,1573,33.22,4,4,0,0,0,6,6,0,emp019,Sam,34.79,No,Normal activity,66.19%,2025-08-13T12:46:13.930268,,
+27.93,udp,dns,FIN,12,26,1821,889,23.9,2,3,0,0,0,5,10,0,emp023,Wendy,43.26,Yes,High risk behavior detected,85.02%,2025-08-13T12:46:17.045610,Suspicious Login Activity,al02
+20.35,udp,http,ESTABLISHED,45,10,1883,986,24.26,10,3,0,0,2,3,7,0,emp008,Hank,43.18,Yes,High risk behavior detected,84.85%,2025-08-13T12:46:20.156624,Privilege Escalation Attempt,al01
+22.34,tcp,http,FIN,11,48,1445,1767,8.37,10,5,0,0,1,2,10,0,emp025,Yara,39.33,Yes,Moderate risk behavior detected,76.28%,2025-08-13T12:46:23.272134,,
+28.5,udp,http,ESTABLISHED,17,38,780,1715,33.62,7,4,0,0,0,6,9,0,emp009,Ivy,42.08,Yes,High risk behavior detected,82.39%,2025-08-13T12:46:26.396755,Suspicious Login Activity,al02
+23.76,udp,http,FIN,17,29,752,1112,41.75,3,1,0,0,2,9,6,0,emp019,Sam,38.03,No,Normal activity,73.39%,2025-08-13T12:46:29.529719,,
+8.12,udp,http,FIN,10,17,1885,1627,23.6,10,4,0,0,1,5,1,0,emp014,Nate,43.54,Yes,High risk behavior detected,85.64%,2025-08-13T12:46:32.648443,Suspicious Login Activity,al01
+24.94,udp,http,FIN,43,22,1022,591,43.77,5,1,0,0,2,7,1,0,emp017,Quinn,41.72,Yes,High risk behavior detected,81.61%,2025-08-13T12:46:35.821142,Privilege Escalation Attempt,al04
+1.34,icmp,ftp,INT,87,90,8011,6258,229.17,12,13,1,5,9,22,28,1,emp016,Paul,29.51,No,Normal activity,54.46%,2025-08-13T12:46:38.931947,,
+27.75,tcp,http,ESTABLISHED,28,44,1722,1400,20.71,3,4,0,0,2,1,6,0,emp003,Charlie,37.28,No,Normal activity,71.74%,2025-08-13T12:46:42.050882,,
+12.64,udp,http,ESTABLISHED,10,37,880,891,49.94,10,4,0,0,2,10,9,0,emp011,Kate,41.33,Yes,High risk behavior detected,80.73%,2025-08-13T12:46:45.174086,Suspicious Login Activity,al03
+11.94,udp,http,FIN,14,47,1581,1117,33.83,7,5,0,0,2,1,8,0,emp007,Grace,38.26,No,Normal activity,73.91%,2025-08-13T12:46:48.284714,,
+24.18,tcp,dns,FIN,22,12,1748,1322,46.36,3,4,0,0,1,6,2,0,emp016,Paul,40.9,Yes,Moderate risk behavior detected,79.78%,2025-08-13T12:46:51.395370,,
+0.34,icmp,ssh,INT,91,93,8530,9557,200.28,17,15,1,8,6,23,24,1,emp015,Olive,28.8,No,Normal activity,52.9%,2025-08-13T12:46:54.503811,,
+6.44,tcp,dns,ESTABLISHED,24,46,907,1959,15.2,3,5,0,0,2,9,8,0,emp025,Yara,40.95,Yes,Moderate risk behavior detected,79.89%,2025-08-13T12:46:57.613906,,
+4.27,icmp,ftp,INT,83,96,6832,9256,506.81,20,18,1,8,9,25,25,1,emp022,Victor,29.5,No,Normal activity,54.44%,2025-08-13T12:47:00.729880,,
+3.5,icmp,ssh,CON,97,91,5387,5349,760.02,12,10,1,9,5,26,28,1,emp008,Hank,29.23,No,Normal activity,53.85%,2025-08-13T12:47:03.838873,,
+17.01,tcp,http,ESTABLISHED,15,26,775,1303,38.91,9,2,0,0,0,3,10,0,emp007,Grace,39.34,Yes,Moderate risk behavior detected,76.3%,2025-08-13T12:47:06.916664,,
+23.32,tcp,dns,ESTABLISHED,10,21,1523,699,42.21,2,5,0,0,0,9,8,0,emp007,Grace,37.0,No,Normal activity,71.12%,2025-08-13T12:47:10.025421,,
+29.27,udp,dns,ESTABLISHED,19,14,1537,977,42.57,6,1,0,0,0,6,1,0,emp004,David,46.96,Yes,High risk behavior detected,93.24%,2025-08-13T12:47:13.136351,Unauthorized File Access,al03
+15.66,tcp,http,FIN,34,10,1897,1201,39.7,6,2,0,0,2,6,10,0,emp020,Tina,39.12,Yes,Moderate risk behavior detected,75.83%,2025-08-13T12:47:16.245602,,
+2.95,icmp,ftp,CON,83,94,8940,9162,436.1,14,19,1,10,5,23,24,1,emp012,Leo,30.77,No,Normal activity,57.27%,2025-08-13T12:47:19.375803,,
+18.05,tcp,dns,FIN,16,23,1064,908,22.58,1,1,0,0,1,2,2,0,emp017,Quinn,44.3,Yes,High risk behavior detected,87.33%,2025-08-13T12:47:22.484429,Suspicious Login Activity,al01
+28.55,udp,dns,FIN,40,40,1647,1893,22.6,6,5,0,0,2,2,6,0,emp025,Yara,42.03,Yes,High risk behavior detected,82.28%,2025-08-13T12:47:25.600697,Privilege Escalation Attempt,al04
+27.32,udp,dns,ESTABLISHED,48,39,1478,1761,24.59,4,4,0,0,1,10,4,0,emp005,Eve,44.0,Yes,High risk behavior detected,86.66%,2025-08-13T12:47:28.716418,Database Connection Anomaly,al04
+26.38,udp,dns,FIN,39,28,1536,1792,36.73,8,1,0,0,2,10,9,0,emp022,Victor,42.38,Yes,High risk behavior detected,83.07%,2025-08-13T12:47:31.813083,Privilege Escalation Attempt,al01
+14.36,tcp,http,FIN,43,41,538,615,19.67,3,4,0,0,1,6,6,0,emp009,Ivy,35.14,No,Normal activity,66.98%,2025-08-13T12:47:34.940798,,
+2.41,icmp,ssh,CON,90,95,5290,9383,480.01,17,17,1,9,5,25,28,1,emp019,Sam,29.9,No,Normal activity,55.33%,2025-08-13T12:47:38.042537,,
+2.07,icmp,ftp,INT,91,96,8478,8672,236.77,12,20,1,7,8,22,23,1,emp007,Grace,29.13,No,Normal activity,53.63%,2025-08-13T12:47:41.145794,,
+8.34,tcp,http,ESTABLISHED,10,22,1090,634,40.34,4,2,0,0,2,4,3,0,emp003,Charlie,41.58,Yes,High risk behavior detected,81.28%,2025-08-13T12:47:44.258614,Suspicious Login Activity,al02
+1.29,icmp,ssh,INT,83,94,7426,7736,833.73,11,18,1,8,6,25,22,1,emp019,Sam,28.36,No,Normal activity,51.92%,2025-08-13T12:47:47.371638,,
+9.15,tcp,http,ESTABLISHED,33,25,846,1715,20.21,1,5,0,0,2,6,10,0,emp006,Frank,39.12,Yes,Moderate risk behavior detected,75.82%,2025-08-13T12:47:50.474609,,
+19.45,tcp,dns,FIN,46,16,1578,1695,20.29,5,1,0,0,2,10,9,0,emp003,Charlie,38.25,No,Normal activity,73.89%,2025-08-13T12:47:53.607820,,
+20.73,tcp,dns,ESTABLISHED,11,24,567,1418,14.2,4,2,0,0,1,2,2,0,emp017,Quinn,43.65,Yes,High risk behavior detected,85.89%,2025-08-13T12:47:56.710356,Suspicious Login Activity,al01
+14.9,udp,dns,ESTABLISHED,46,28,1209,878,17.97,1,3,0,0,1,4,1,0,emp015,Olive,45.81,Yes,High risk behavior detected,90.69%,2025-08-13T12:47:59.828642,Unauthorized File Access,al01
+9.33,tcp,http,FIN,43,16,1005,1321,27.12,4,5,0,0,2,4,5,0,emp006,Frank,38.24,No,Normal activity,73.87%,2025-08-13T12:48:02.947795,,
+17.65,udp,dns,FIN,33,46,1171,1050,16.28,3,3,0,0,0,6,10,0,emp004,David,42.32,Yes,High risk behavior detected,82.93%,2025-08-13T12:48:06.065479,Suspicious Login Activity,al01
+16.11,udp,dns,FIN,23,28,855,1476,43.8,9,2,0,0,2,7,6,0,emp014,Nate,43.0,Yes,High risk behavior detected,84.44%,2025-08-13T12:48:09.184666,Privilege Escalation Attempt,al02
+9.19,udp,http,FIN,49,47,1586,1355,44.69,3,5,0,0,0,9,1,0,emp009,Ivy,40.76,Yes,Moderate risk behavior detected,79.46%,2025-08-13T12:48:12.304388,,
+24.59,tcp,http,FIN,44,35,1630,1028,21.61,8,5,0,0,2,1,7,0,emp019,Sam,36.3,No,Normal activity,69.55%,2025-08-13T12:48:15.433255,,
+8.6,tcp,dns,FIN,45,23,1526,510,42.48,2,4,0,0,0,2,3,0,emp006,Frank,37.84,No,Normal activity,72.99%,2025-08-13T12:48:18.546737,,
+12.77,tcp,http,FIN,47,18,776,822,42.07,9,5,0,0,0,4,9,0,emp023,Wendy,35.15,No,Normal activity,66.99%,2025-08-13T12:48:21.681164,,
+29.68,tcp,dns,FIN,32,29,1519,1067,21.14,9,1,0,0,1,6,3,0,emp021,Uma,39.61,Yes,Moderate risk behavior detected,76.91%,2025-08-13T12:48:24.814774,,
+29.76,tcp,http,FIN,21,13,1831,1552,14.64,1,5,0,0,0,8,3,0,emp014,Nate,32.28,No,Normal activity,60.63%,2025-08-13T12:48:27.919199,,
+26.21,tcp,http,ESTABLISHED,45,29,1428,1437,27.72,2,3,0,0,1,5,10,0,emp020,Tina,37.0,No,Normal activity,71.12%,2025-08-13T12:48:31.036877,,
+11.66,udp,dns,ESTABLISHED,28,17,503,562,41.35,8,3,0,0,0,7,9,0,emp021,Uma,43.21,Yes,High risk behavior detected,84.91%,2025-08-13T12:48:34.161722,Suspicious Login Activity,al01
